@@ -31,6 +31,9 @@ module HitobitoDigisusLab
 
       PersonSerializer.include(Iwi::PersonSerializer)
       GroupSerializer.include(Iwi::GroupSerializer)
+
+      Event::ParticipationContactData.include(Iwi::Event::ParticipationContactData)
+      Event::ApiRegistration::Applicant.updatable_attributes = [:company_name, :position]
     end
 
     initializer "hitobito_digisus_lab.add_settings" do |_app|

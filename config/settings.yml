@@ -10,3 +10,7 @@ application:
     de: Deutsch
     en: English
     fr: Français
+
+event:
+  api_registrations:
+    enabled: true
